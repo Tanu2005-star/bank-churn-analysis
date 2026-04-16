@@ -1,0 +1,34 @@
+-- CREATE DATABASE bank_analysis;
+-- USE bank_analysis;
+-- SELECT Exited, COUNT(*) AS total_customers
+-- FROM bank_data 
+-- GROUP BY Exited;
+-- SELECT Gender, COUNT(*) AS total, SUM(Exited) AS churned 
+-- FROM bank_data
+-- GROUP BY Gender;
+-- SELECT Geography, COUNT(*) AS total, SUM(Exited) AS churned 
+-- FROM bank_data
+-- GROUP BY Geography;
+-- SELECT 
+-- CASE 
+-- WHEN Creditscore < 500 THEN 'Low'
+-- WHEN Creditscore BETWEEN 500 AND 700 THEN 'Medium'
+-- ELSE 'High'
+-- END AS Score_Group,
+-- COUNT(*) AS total,
+-- SUM(Exited) AS churned
+-- FROM bank_data
+-- GROUP BY Score_Group;
+-- SELECT IsActiveMember, COUNT(*) AS total, SUM(Exited) AS churned
+-- FROM bank_data
+-- GROUP BY IsActiveMember;
+-- SELECT 
+-- CASE 
+-- WHEN Balance = 0 THEN 'Zero Balance'
+-- WHEN Balance < 50000 THEN 'Low Balance'
+-- ELSE 'High Balance'
+-- END AS Balance_Group, 
+-- COUNT(*) AS total, 
+-- SUM(Exited) AS churned
+-- FROM bank_data
+-- GROUP BY Balance_Group;
